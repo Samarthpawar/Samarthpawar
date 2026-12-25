@@ -6,6 +6,18 @@
   </picture>
 </div>
 
+<div align="center">
+  <a href="https://www.linkedin.com/in/samarth-pawar-316013265/">
+    <img src="https://img.shields.io/badge/LinkedIn-0B101B?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
+  </a>
+  <a href="mailto:samarthpawar7770@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0B101B?style=for-the-badge&logo=gmail&logoColor=818CF8" alt="Email" />
+  </a>
+  <a href="https://github.com/Samarthpawar?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-0B101B?style=for-the-badge&logo=github&logoColor=F8FAFC" alt="Repositories" />
+  </a>
+</div>
+
 <br />
 
 ### `// ABOUT`
